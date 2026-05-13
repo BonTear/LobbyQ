@@ -1,3 +1,49 @@
 body {
-    color: red;
+    background: #122056;
+}
+
+.containers {
+    margin: 0;
+    padding: 0 10px 0 10px;
+    display: flex;
+    height: 90dvh;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.serial_list, .available_doctors {
+    border: 2px solid #5b65dd;
+    border-top: 0;
+    border-radius: 0 0 5px 5px;
+    height: 90dvh;
+    width: 49.3%;
+}
+
+.labels {
+    margin: 2dvh 0 2px 0;
+    padding: 0 10px 0 10px;
+    display: flex;
+    height: 5dvh;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.serial_list_label, .available_doctors_label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Audiowide;
+    font-size: 40px;
+    font-weight: bolder;
+    color: #eeeefc;
+    border: 2px solid #5b65dd;
+    border-bottom: 0;
+    background: #5b65dd;
+    border-radius: 5px 5px 0 0;
+    height: 5dvh;
+    width: 49.3%;
 }
